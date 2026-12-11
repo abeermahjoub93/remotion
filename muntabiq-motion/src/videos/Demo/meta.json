@@ -1,0 +1,6 @@
+{
+  "id": "Demo",
+  "durationInFrames": 210,
+  "scenes": {"title": {"from": 0, "dur": 150}, "end": {"from": 150, "dur": 60}},
+  "keyframes": {"title-hold": 110, "endcard-hold": 190}
+}
